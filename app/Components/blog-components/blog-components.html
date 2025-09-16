@@ -1,0 +1,23 @@
+<div class="card">
+  <h1>{{titulo}}</h1>
+  <h3>{{autor}}</h3>
+  <p>{{dia}}/{{mes}}/{{ano}}</p>
+  <p>{{conteudo}}</p>
+  <button (click)="incrementar()">Curtir</button>
+  <p>Curtidas❤️: {{ Valor }}</p>
+
+  <div>
+  <input placeholder="Post" [(ngModel)]="novo.post">
+  <button (click)="add()">Adicionar</button>
+</div>
+
+<ul>
+  @for (p of produtos; track $index) {
+  <li>
+    {{ p.post }}
+    <button (click)="remover($index)">remover</button>
+  </li>
+  }
+</ul>
+<hr>
+</div>
